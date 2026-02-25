@@ -1,0 +1,46 @@
+{
+  "inboxes": [
+    {
+      "id": "coaching",
+      "name": "Tennis Coaching",
+      "provider": "gmail",
+      "label": "Coaching",
+      "priority": "high",
+      "keywords": ["practice", "match", "game", "tournament", "schedule", "cancelled", "rescheduled", "rain", "weather", "court", "team", "player"],
+      "alert_conditions": {
+        "direct_mention": true,
+        "reply_to_me": true,
+        "keywords": true,
+        "from_school_domain": false
+      },
+      "auto_actions": {
+        "propose_calendar_events": true,
+        "check_weather": true
+      }
+    },
+    {
+      "id": "school",
+      "name": "School/Student",
+      "provider": "gmail",
+      "label": "School",
+      "priority": "medium",
+      "keywords": ["assignment", "deadline", "exam", "quiz", "class", "professor", "grade", "syllabus", "registration", "tuition", "financial aid"],
+      "alert_conditions": {
+        "direct_mention": true,
+        "reply_to_me": true,
+        "keywords": true,
+        "deadline_approaching": true
+      },
+      "auto_actions": {
+        "propose_calendar_events": true,
+        "track_deadlines": true
+      }
+    }
+  ],
+  "notifications": {
+    "channel": "telegram",
+    "to": "7936258933",
+    "format": "group_by_inbox"
+  },
+  "check_interval_minutes": 5
+}
