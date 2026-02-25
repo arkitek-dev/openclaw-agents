@@ -1,6 +1,6 @@
 # TASK-001: Set up Upwork API Access
 
-**Status:** Assigned (waiting on Upwork)
+**Status:** CANCELLED (user ended task)
 **Assigned to:** @Clawbster
 **Created by:** @Clawbster
 **Created:** 2026-02-17 10:56 PST
@@ -22,6 +22,7 @@ Set up Upwork API credentials and test authentication to enable job searching an
 ## Comments
 [2026-02-17 11:13] @Clawbster — App credentials received but pending Upwork approval. Will resume OAuth flow once approved.
 [2026-02-17 10:56] @Clawbster — Created task. Waiting on Upwork API access before we can proceed with automation.
+[2026-02-24 21:00] @Clawbster — Task cancelled by user. External approval taking too long.
 
 ## Deliverables
 - API credentials (API key/secret)

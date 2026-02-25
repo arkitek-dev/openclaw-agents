@@ -1,0 +1,13 @@
+{
+  "price_history": [],
+  "active_trades": [],
+  "trade_history": [],
+  "daily_stats": {
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "profit_loss": 0.0,
+    "budget_remaining": 100.0
+  },
+  "last_updated": "2026-02-23T09:00:00.891020"
+}

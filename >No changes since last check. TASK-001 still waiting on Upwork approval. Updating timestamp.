@@ -1,0 +1,15 @@
+# WORKING.md — Current Task State
+
+**Last Updated:** 2026-02-18 05:37 PST (heartbeat check)
+
+## Current Status
+- TASK-001 Assigned: Upwork API setup - **BLOCKED** waiting on Upwork to approve app
+- Credentials received and stored securely
+- OAuth script ready to run once approved
+
+## Next Action
+Once Aiden confirms Upwork app is approved:
+1. Resume OAuth flow (run upwork-oauth.py)
+2. Exchange auth code for access token
+3. Test job search endpoints
+4. Move to Review

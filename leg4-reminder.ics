@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Clawbster//EN
+BEGIN:VEVENT
+DTSTART:20260309T223000
+DTEND:20260309T235900
+TZID:America/Los_Angeles
+SUMMARY:DUE: Leg 4 - Beats & Arc Challenge (BA 282)
+DESCRIPTION:Drafting Your Career Blueprint - Leg 4 - Beats & Arc Challenge\nPoints: 30\nSubmit: website URL or file upload\nOne team member submits link to Team Race Guide workbook\nCanvas: https://canvas.oregonstate.edu/courses/2030484/assignments/10362880
+URL:https://canvas.oregonstate.edu/courses/2030484/assignments/10362880
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Leg 4 - Beats & Arc Challenge due in 2 days!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Leg 4 - Beats & Arc Challenge due TOMORROW!
+END:VALARM
+END:VEVENT
+END:VCALENDAR

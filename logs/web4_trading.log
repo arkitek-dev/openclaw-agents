@@ -1,0 +1,1967 @@
+2026-02-17 20:35:56,049 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-17 20:35:56,049 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-17 20:35:56,049 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-17 20:35:56,049 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-17 20:35:56,049 | INFO | 
+2026-02-17 20:35:56,049 | INFO |    Agent ID: genesis
+2026-02-17 20:35:56,049 | INFO |    Initial Budget: $100.00
+2026-02-17 20:35:56,049 | INFO |    Paper Trading: True
+2026-02-17 20:35:56,049 | INFO | 
+2026-02-17 20:35:56,049 | INFO | 🤖 Web4 Bot initialized
+2026-02-17 20:35:56,049 | INFO |    Daily Budget: $100.0
+2026-02-17 20:35:56,049 | INFO |    Max Trade: $20.0
+2026-02-17 20:35:56,049 | INFO |    Paper Trading: True
+2026-02-17 20:35:56,049 | INFO | No existing agents, starting fresh
+2026-02-17 20:35:56,049 | INFO | 🧬 Web4 Replication System initialized
+2026-02-17 20:35:56,049 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-17 20:35:56,049 | INFO |    Daily burn rate: $8.00
+2026-02-17 20:35:56,050 | INFO | No previous state found, starting fresh
+2026-02-17 20:35:56,050 | INFO | 🆕 SPAWNED Agent f10d285a (Gen 0)
+2026-02-17 20:35:56,050 | INFO |    Budget: $100.00
+2026-02-17 20:35:56,050 | INFO |    Strategy: volatility_straddle
+2026-02-17 20:35:56,050 | INFO | ✅ All systems initialized
+2026-02-17 20:35:56,050 | INFO | 
+==================================================
+2026-02-17 20:35:56,050 | INFO | 🤖 WEB4 CYCLE - 2026-02-17T20:35:56.050332
+2026-02-17 20:35:56,050 | INFO | ==================================================
+
+2026-02-17 20:35:56,050 | INFO | 🔄 Starting trading cycle...
+2026-02-17 20:35:56,279 | INFO | Price check at 2026-02-17T20:35:56.279857
+2026-02-17 20:35:56,280 | INFO | Price: $45,000.00 | Vol: 0.000000 | Compressed: False
+2026-02-17 20:35:56,280 | INFO | 💰 Running economics cycle...
+2026-02-17 20:35:56,280 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-17 20:35:56,280 | INFO |    Starting Balance: $100.00
+2026-02-17 20:35:56,280 | INFO |    Trading Profits:  $+0.00
+2026-02-17 20:35:56,280 | INFO |    Costs:            $4.00
+2026-02-17 20:35:56,280 | INFO |      - API Calls:    $1.00
+2026-02-17 20:35:56,280 | INFO |      - Compute:      $2.00
+2026-02-17 20:35:56,280 | INFO |      - Storage:      $0.50
+2026-02-17 20:35:56,280 | INFO |      - Network:      $0.50
+2026-02-17 20:35:56,280 | INFO |    Ending Balance:   $96.00
+2026-02-17 20:35:56,280 | INFO |    Sustainability:   0.00x
+2026-02-17 20:35:56,280 | INFO |    Replication Fund: $0.00
+2026-02-17 20:35:56,280 | INFO | 🚨 Burning capital fast - need action!
+2026-02-17 20:35:56,281 | INFO | 💰 Agent f10d285a P&L: $+0.00 | Balance: $100.00
+2026-02-17 20:35:56,281 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-17 (1 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $4.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-4.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-17 20:35:56,281 | INFO | ⛽ Runway: 12.5 days
+2026-02-17 20:35:56,281 | INFO | 
+==================================================
+2026-02-17 20:35:56,281 | INFO | ✅ Cycle complete
+2026-02-17 20:35:56,281 | INFO | ==================================================
+
+2026-02-20 07:16:57,793 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-20 07:16:57,794 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-20 07:16:57,794 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-20 07:16:57,794 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-20 07:16:57,794 | INFO | 
+2026-02-20 07:16:57,794 | INFO |    Agent ID: genesis
+2026-02-20 07:16:57,794 | INFO |    Initial Budget: $100.00
+2026-02-20 07:16:57,794 | INFO |    Paper Trading: True
+2026-02-20 07:16:57,794 | INFO | 
+2026-02-20 07:16:57,794 | INFO | 🤖 Web4 Bot initialized
+2026-02-20 07:16:57,794 | INFO |    Daily Budget: $100.0
+2026-02-20 07:16:57,794 | INFO |    Max Trade: $20.0
+2026-02-20 07:16:57,794 | INFO |    Paper Trading: True
+2026-02-20 07:16:57,795 | INFO | 📂 Loaded 1 agents from registry
+2026-02-20 07:16:57,795 | INFO | 🧬 Web4 Replication System initialized
+2026-02-20 07:16:57,795 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-20 07:16:57,795 | INFO |    Daily burn rate: $8.00
+2026-02-20 07:16:57,795 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-20 07:16:57,796 | INFO | 🆕 SPAWNED Agent 1902db04 (Gen 0)
+2026-02-20 07:16:57,796 | INFO |    Budget: $100.00
+2026-02-20 07:16:57,796 | INFO |    Strategy: volatility_straddle
+2026-02-20 07:16:57,796 | INFO | ✅ All systems initialized
+2026-02-20 07:16:57,796 | INFO | 
+==================================================
+2026-02-20 07:16:57,796 | INFO | 🤖 WEB4 CYCLE - 2026-02-20T07:16:57.796350
+2026-02-20 07:16:57,796 | INFO | ==================================================
+
+2026-02-20 07:16:57,796 | INFO | 🔄 Starting trading cycle...
+2026-02-20 07:17:32,638 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-20 07:17:32,641 | ERROR | Failed to get price, skipping cycle
+2026-02-20 07:17:32,641 | INFO | 💰 Running economics cycle...
+2026-02-20 07:17:32,644 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-20 07:17:32,644 | INFO |    Starting Balance: $100.00
+2026-02-20 07:17:32,644 | INFO |    Trading Profits:  $+0.00
+2026-02-20 07:17:32,644 | INFO |    Costs:            $4.00
+2026-02-20 07:17:32,644 | INFO |      - API Calls:    $1.00
+2026-02-20 07:17:32,644 | INFO |      - Compute:      $2.00
+2026-02-20 07:17:32,644 | INFO |      - Storage:      $0.50
+2026-02-20 07:17:32,644 | INFO |      - Network:      $0.50
+2026-02-20 07:17:32,644 | INFO |    Ending Balance:   $96.00
+2026-02-20 07:17:32,645 | INFO |    Sustainability:   0.00x
+2026-02-20 07:17:32,645 | INFO |    Replication Fund: $0.00
+2026-02-20 07:17:32,645 | INFO | 🚨 Burning capital fast - need action!
+2026-02-20 07:17:32,645 | INFO | 💰 Agent 1902db04 P&L: $+0.00 | Balance: $100.00
+2026-02-20 07:17:32,645 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-20 (2 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $8.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-8.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-20 07:17:32,646 | INFO | ⛽ Runway: 12.5 days
+2026-02-20 07:17:32,646 | INFO | 
+==================================================
+2026-02-20 07:17:32,646 | INFO | ✅ Cycle complete
+2026-02-20 07:17:32,646 | INFO | ==================================================
+
+2026-02-20 11:55:21,461 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-20 11:55:21,462 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-20 11:55:21,462 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-20 11:55:21,462 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-20 11:55:21,462 | INFO | 
+2026-02-20 11:55:21,462 | INFO |    Agent ID: genesis
+2026-02-20 11:55:21,462 | INFO |    Initial Budget: $100.00
+2026-02-20 11:55:21,462 | INFO |    Paper Trading: True
+2026-02-20 11:55:21,462 | INFO | 
+2026-02-20 11:55:21,462 | INFO | 🤖 Web4 Bot initialized
+2026-02-20 11:55:21,462 | INFO |    Daily Budget: $100.0
+2026-02-20 11:55:21,462 | INFO |    Max Trade: $20.0
+2026-02-20 11:55:21,462 | INFO |    Paper Trading: True
+2026-02-20 11:55:21,462 | INFO | 📂 Loaded 2 agents from registry
+2026-02-20 11:55:21,462 | INFO | 🧬 Web4 Replication System initialized
+2026-02-20 11:55:21,462 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-20 11:55:21,462 | INFO |    Daily burn rate: $8.00
+2026-02-20 11:55:21,463 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-20 11:55:21,463 | INFO | 🆕 SPAWNED Agent 74ee60a3 (Gen 0)
+2026-02-20 11:55:21,463 | INFO |    Budget: $100.00
+2026-02-20 11:55:21,463 | INFO |    Strategy: volatility_straddle
+2026-02-20 11:55:21,463 | INFO | ✅ All systems initialized
+2026-02-20 11:55:21,463 | INFO | 
+==================================================
+2026-02-20 11:55:21,463 | INFO | 🤖 WEB4 CYCLE - 2026-02-20T11:55:21.463437
+2026-02-20 11:55:21,463 | INFO | ==================================================
+
+2026-02-20 11:55:21,463 | INFO | 🔄 Starting trading cycle...
+2026-02-20 12:36:10,957 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-20 12:36:10,957 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-20 12:36:10,957 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-20 12:36:10,957 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-20 12:36:10,957 | INFO | 
+2026-02-20 12:36:10,957 | INFO |    Agent ID: genesis
+2026-02-20 12:36:10,957 | INFO |    Initial Budget: $100.00
+2026-02-20 12:36:10,957 | INFO |    Paper Trading: True
+2026-02-20 12:36:10,957 | INFO | 
+2026-02-20 12:36:10,957 | INFO | 🤖 Web4 Bot initialized
+2026-02-20 12:36:10,957 | INFO |    Daily Budget: $100.0
+2026-02-20 12:36:10,957 | INFO |    Max Trade: $20.0
+2026-02-20 12:36:10,957 | INFO |    Paper Trading: True
+2026-02-20 12:36:10,958 | INFO | 📂 Loaded 3 agents from registry
+2026-02-20 12:36:10,958 | INFO | 🧬 Web4 Replication System initialized
+2026-02-20 12:36:10,958 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-20 12:36:10,958 | INFO |    Daily burn rate: $8.00
+2026-02-20 12:36:10,958 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-20 12:36:10,958 | INFO | 🆕 SPAWNED Agent fa3d793a (Gen 0)
+2026-02-20 12:36:10,958 | INFO |    Budget: $100.00
+2026-02-20 12:36:10,959 | INFO |    Strategy: volatility_straddle
+2026-02-20 12:36:10,959 | INFO | ✅ All systems initialized
+2026-02-20 12:36:10,959 | INFO | 
+==================================================
+2026-02-20 12:36:10,959 | INFO | 🤖 WEB4 CYCLE - 2026-02-20T12:36:10.959073
+2026-02-20 12:36:10,959 | INFO | ==================================================
+
+2026-02-20 12:36:10,959 | INFO | 🔄 Starting trading cycle...
+2026-02-20 12:36:40,981 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-20 12:36:40,984 | ERROR | Failed to get price, skipping cycle
+2026-02-20 12:36:40,985 | INFO | 💰 Running economics cycle...
+2026-02-20 12:36:40,989 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-20 12:36:40,989 | INFO |    Starting Balance: $100.00
+2026-02-20 12:36:40,989 | INFO |    Trading Profits:  $+0.00
+2026-02-20 12:36:40,989 | INFO |    Costs:            $4.00
+2026-02-20 12:36:40,989 | INFO |      - API Calls:    $1.00
+2026-02-20 12:36:40,989 | INFO |      - Compute:      $2.00
+2026-02-20 12:36:40,989 | INFO |      - Storage:      $0.50
+2026-02-20 12:36:40,989 | INFO |      - Network:      $0.50
+2026-02-20 12:36:40,989 | INFO |    Ending Balance:   $96.00
+2026-02-20 12:36:40,990 | INFO |    Sustainability:   0.00x
+2026-02-20 12:36:40,990 | INFO |    Replication Fund: $0.00
+2026-02-20 12:36:40,990 | INFO | 🚨 Burning capital fast - need action!
+2026-02-20 12:36:40,991 | INFO | 💰 Agent fa3d793a P&L: $+0.00 | Balance: $100.00
+2026-02-20 12:36:40,991 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-20 (3 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $12.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-12.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-20 12:36:40,991 | INFO | ⛽ Runway: 12.5 days
+2026-02-20 12:36:40,991 | INFO | 
+==================================================
+2026-02-20 12:36:40,991 | INFO | ✅ Cycle complete
+2026-02-20 12:36:40,991 | INFO | ==================================================
+
+2026-02-20 13:36:08,827 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-20 13:36:08,827 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-20 13:36:08,827 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-20 13:36:08,827 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-20 13:36:08,827 | INFO | 
+2026-02-20 13:36:08,827 | INFO |    Agent ID: genesis
+2026-02-20 13:36:08,827 | INFO |    Initial Budget: $100.00
+2026-02-20 13:36:08,827 | INFO |    Paper Trading: True
+2026-02-20 13:36:08,827 | INFO | 
+2026-02-20 13:36:08,828 | INFO | 🤖 Web4 Bot initialized
+2026-02-20 13:36:08,828 | INFO |    Daily Budget: $100.0
+2026-02-20 13:36:08,828 | INFO |    Max Trade: $20.0
+2026-02-20 13:36:08,828 | INFO |    Paper Trading: True
+2026-02-20 13:36:08,828 | INFO | 📂 Loaded 4 agents from registry
+2026-02-20 13:36:08,828 | INFO | 🧬 Web4 Replication System initialized
+2026-02-20 13:36:08,828 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-20 13:36:08,828 | INFO |    Daily burn rate: $8.00
+2026-02-20 13:36:08,828 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-20 13:36:08,829 | INFO | 🆕 SPAWNED Agent 8964225e (Gen 0)
+2026-02-20 13:36:08,829 | INFO |    Budget: $100.00
+2026-02-20 13:36:08,829 | INFO |    Strategy: volatility_straddle
+2026-02-20 13:36:08,829 | INFO | ✅ All systems initialized
+2026-02-20 13:36:08,829 | INFO | 
+==================================================
+2026-02-20 13:36:08,829 | INFO | 🤖 WEB4 CYCLE - 2026-02-20T13:36:08.829319
+2026-02-20 13:36:08,829 | INFO | ==================================================
+
+2026-02-20 13:36:08,829 | INFO | 🔄 Starting trading cycle...
+2026-02-20 13:36:38,847 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-20 13:36:38,849 | ERROR | Failed to get price, skipping cycle
+2026-02-20 13:36:38,849 | INFO | 💰 Running economics cycle...
+2026-02-20 13:36:38,856 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-20 13:36:38,857 | INFO |    Starting Balance: $100.00
+2026-02-20 13:36:38,857 | INFO |    Trading Profits:  $+0.00
+2026-02-20 13:36:38,857 | INFO |    Costs:            $4.00
+2026-02-20 13:36:38,857 | INFO |      - API Calls:    $1.00
+2026-02-20 13:36:38,857 | INFO |      - Compute:      $2.00
+2026-02-20 13:36:38,857 | INFO |      - Storage:      $0.50
+2026-02-20 13:36:38,858 | INFO |      - Network:      $0.50
+2026-02-20 13:36:38,858 | INFO |    Ending Balance:   $96.00
+2026-02-20 13:36:38,858 | INFO |    Sustainability:   0.00x
+2026-02-20 13:36:38,858 | INFO |    Replication Fund: $0.00
+2026-02-20 13:36:38,858 | INFO | 🚨 Burning capital fast - need action!
+2026-02-20 13:36:38,859 | INFO | 💰 Agent 8964225e P&L: $+0.00 | Balance: $100.00
+2026-02-20 13:36:38,859 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-20 (4 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $16.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-16.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-20 13:36:38,859 | INFO | ⛽ Runway: 12.5 days
+2026-02-20 13:36:38,859 | INFO | 
+==================================================
+2026-02-20 13:36:38,859 | INFO | ✅ Cycle complete
+2026-02-20 13:36:38,859 | INFO | ==================================================
+
+2026-02-20 14:36:06,674 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-20 14:36:06,674 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-20 14:36:06,674 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-20 14:36:06,674 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-20 14:36:06,674 | INFO | 
+2026-02-20 14:36:06,674 | INFO |    Agent ID: genesis
+2026-02-20 14:36:06,674 | INFO |    Initial Budget: $100.00
+2026-02-20 14:36:06,674 | INFO |    Paper Trading: True
+2026-02-20 14:36:06,674 | INFO | 
+2026-02-20 14:36:06,674 | INFO | 🤖 Web4 Bot initialized
+2026-02-20 14:36:06,674 | INFO |    Daily Budget: $100.0
+2026-02-20 14:36:06,674 | INFO |    Max Trade: $20.0
+2026-02-20 14:36:06,674 | INFO |    Paper Trading: True
+2026-02-20 14:36:06,675 | INFO | 📂 Loaded 5 agents from registry
+2026-02-20 14:36:06,675 | INFO | 🧬 Web4 Replication System initialized
+2026-02-20 14:36:06,675 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-20 14:36:06,675 | INFO |    Daily burn rate: $8.00
+2026-02-20 14:36:06,675 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-20 14:36:06,676 | INFO | 🆕 SPAWNED Agent 9be7af49 (Gen 0)
+2026-02-20 14:36:06,676 | INFO |    Budget: $100.00
+2026-02-20 14:36:06,676 | INFO |    Strategy: volatility_straddle
+2026-02-20 14:36:06,676 | INFO | ✅ All systems initialized
+2026-02-20 14:36:06,676 | INFO | 
+==================================================
+2026-02-20 14:36:06,676 | INFO | 🤖 WEB4 CYCLE - 2026-02-20T14:36:06.676298
+2026-02-20 14:36:06,676 | INFO | ==================================================
+
+2026-02-20 14:36:06,676 | INFO | 🔄 Starting trading cycle...
+2026-02-20 14:36:37,066 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-20 14:36:37,069 | ERROR | Failed to get price, skipping cycle
+2026-02-20 14:36:37,069 | INFO | 💰 Running economics cycle...
+2026-02-20 14:36:37,072 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-20 14:36:37,072 | INFO |    Starting Balance: $100.00
+2026-02-20 14:36:37,073 | INFO |    Trading Profits:  $+0.00
+2026-02-20 14:36:37,073 | INFO |    Costs:            $4.00
+2026-02-20 14:36:37,073 | INFO |      - API Calls:    $1.00
+2026-02-20 14:36:37,074 | INFO |      - Compute:      $2.00
+2026-02-20 14:36:37,074 | INFO |      - Storage:      $0.50
+2026-02-20 14:36:37,074 | INFO |      - Network:      $0.50
+2026-02-20 14:36:37,074 | INFO |    Ending Balance:   $96.00
+2026-02-20 14:36:37,074 | INFO |    Sustainability:   0.00x
+2026-02-20 14:36:37,074 | INFO |    Replication Fund: $0.00
+2026-02-20 14:36:37,074 | INFO | 🚨 Burning capital fast - need action!
+2026-02-20 14:36:37,076 | INFO | 💰 Agent 9be7af49 P&L: $+0.00 | Balance: $100.00
+2026-02-20 14:36:37,076 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-20 (5 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $20.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-20.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-20 14:36:37,076 | INFO | ⛽ Runway: 12.5 days
+2026-02-20 14:36:37,076 | INFO | 
+==================================================
+2026-02-20 14:36:37,076 | INFO | ✅ Cycle complete
+2026-02-20 14:36:37,076 | INFO | ==================================================
+
+2026-02-20 15:36:09,962 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-20 15:36:09,962 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-20 15:36:09,962 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-20 15:36:09,962 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-20 15:36:09,962 | INFO | 
+2026-02-20 15:36:09,962 | INFO |    Agent ID: genesis
+2026-02-20 15:36:09,962 | INFO |    Initial Budget: $100.00
+2026-02-20 15:36:09,962 | INFO |    Paper Trading: True
+2026-02-20 15:36:09,962 | INFO | 
+2026-02-20 15:36:09,962 | INFO | 🤖 Web4 Bot initialized
+2026-02-20 15:36:09,962 | INFO |    Daily Budget: $100.0
+2026-02-20 15:36:09,962 | INFO |    Max Trade: $20.0
+2026-02-20 15:36:09,962 | INFO |    Paper Trading: True
+2026-02-20 15:36:09,963 | INFO | 📂 Loaded 6 agents from registry
+2026-02-20 15:36:09,963 | INFO | 🧬 Web4 Replication System initialized
+2026-02-20 15:36:09,963 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-20 15:36:09,963 | INFO |    Daily burn rate: $8.00
+2026-02-20 15:36:09,963 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-20 15:36:09,964 | INFO | 🆕 SPAWNED Agent c74e35f8 (Gen 0)
+2026-02-20 15:36:09,964 | INFO |    Budget: $100.00
+2026-02-20 15:36:09,964 | INFO |    Strategy: volatility_straddle
+2026-02-20 15:36:09,964 | INFO | ✅ All systems initialized
+2026-02-20 15:36:09,964 | INFO | 
+==================================================
+2026-02-20 15:36:09,964 | INFO | 🤖 WEB4 CYCLE - 2026-02-20T15:36:09.964448
+2026-02-20 15:36:09,964 | INFO | ==================================================
+
+2026-02-20 15:36:09,964 | INFO | 🔄 Starting trading cycle...
+2026-02-20 15:36:39,988 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-20 15:36:39,989 | ERROR | Failed to get price, skipping cycle
+2026-02-20 15:36:39,989 | INFO | 💰 Running economics cycle...
+2026-02-20 15:36:39,993 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-20 15:36:39,994 | INFO |    Starting Balance: $100.00
+2026-02-20 15:36:39,994 | INFO |    Trading Profits:  $+0.00
+2026-02-20 15:36:39,994 | INFO |    Costs:            $4.00
+2026-02-20 15:36:39,994 | INFO |      - API Calls:    $1.00
+2026-02-20 15:36:39,994 | INFO |      - Compute:      $2.00
+2026-02-20 15:36:39,994 | INFO |      - Storage:      $0.50
+2026-02-20 15:36:39,994 | INFO |      - Network:      $0.50
+2026-02-20 15:36:39,994 | INFO |    Ending Balance:   $96.00
+2026-02-20 15:36:39,994 | INFO |    Sustainability:   0.00x
+2026-02-20 15:36:39,994 | INFO |    Replication Fund: $0.00
+2026-02-20 15:36:39,995 | INFO | 🚨 Burning capital fast - need action!
+2026-02-20 15:36:39,996 | INFO | 💰 Agent c74e35f8 P&L: $+0.00 | Balance: $100.00
+2026-02-20 15:36:39,996 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-20 (6 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $24.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-24.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-20 15:36:39,996 | INFO | ⛽ Runway: 12.5 days
+2026-02-20 15:36:39,996 | INFO | 
+==================================================
+2026-02-20 15:36:39,996 | INFO | ✅ Cycle complete
+2026-02-20 15:36:39,997 | INFO | ==================================================
+
+2026-02-20 21:03:49,536 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-20 21:03:49,537 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-20 21:03:49,537 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-20 21:03:49,537 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-20 21:03:49,537 | INFO | 
+2026-02-20 21:03:49,537 | INFO |    Agent ID: genesis
+2026-02-20 21:03:49,537 | INFO |    Initial Budget: $100.00
+2026-02-20 21:03:49,537 | INFO |    Paper Trading: True
+2026-02-20 21:03:49,537 | INFO | 
+2026-02-20 21:03:49,537 | INFO | 🤖 Web4 Bot initialized
+2026-02-20 21:03:49,537 | INFO |    Daily Budget: $100.0
+2026-02-20 21:03:49,537 | INFO |    Max Trade: $20.0
+2026-02-20 21:03:49,537 | INFO |    Paper Trading: True
+2026-02-20 21:03:49,537 | INFO | 📂 Loaded 7 agents from registry
+2026-02-20 21:03:49,537 | INFO | 🧬 Web4 Replication System initialized
+2026-02-20 21:03:49,537 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-20 21:03:49,537 | INFO |    Daily burn rate: $8.00
+2026-02-20 21:03:49,538 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-20 21:03:49,538 | INFO | 🆕 SPAWNED Agent bda01ce0 (Gen 0)
+2026-02-20 21:03:49,538 | INFO |    Budget: $100.00
+2026-02-20 21:03:49,538 | INFO |    Strategy: volatility_straddle
+2026-02-20 21:03:49,538 | INFO | ✅ All systems initialized
+2026-02-20 21:03:49,538 | INFO | 
+==================================================
+2026-02-20 21:03:49,538 | INFO | 🤖 WEB4 CYCLE - 2026-02-20T21:03:49.538686
+2026-02-20 21:03:49,538 | INFO | ==================================================
+
+2026-02-20 21:03:49,538 | INFO | 🔄 Starting trading cycle...
+2026-02-20 21:47:25,345 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-20 21:47:25,345 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-20 21:47:25,345 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-20 21:47:25,345 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-20 21:47:25,345 | INFO | 
+2026-02-20 21:47:25,345 | INFO |    Agent ID: genesis
+2026-02-20 21:47:25,346 | INFO |    Initial Budget: $100.00
+2026-02-20 21:47:25,346 | INFO |    Paper Trading: True
+2026-02-20 21:47:25,346 | INFO | 
+2026-02-20 21:47:25,346 | INFO | 🤖 Web4 Bot initialized
+2026-02-20 21:47:25,346 | INFO |    Daily Budget: $100.0
+2026-02-20 21:47:25,346 | INFO |    Max Trade: $20.0
+2026-02-20 21:47:25,346 | INFO |    Paper Trading: True
+2026-02-20 21:47:25,346 | INFO | 📂 Loaded 8 agents from registry
+2026-02-20 21:47:25,346 | INFO | 🧬 Web4 Replication System initialized
+2026-02-20 21:47:25,346 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-20 21:47:25,346 | INFO |    Daily burn rate: $8.00
+2026-02-20 21:47:25,346 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-20 21:47:25,347 | INFO | 🆕 SPAWNED Agent fb559393 (Gen 0)
+2026-02-20 21:47:25,347 | INFO |    Budget: $100.00
+2026-02-20 21:47:25,347 | INFO |    Strategy: volatility_straddle
+2026-02-20 21:47:25,347 | INFO | ✅ All systems initialized
+2026-02-20 21:47:25,347 | INFO | 
+==================================================
+2026-02-20 21:47:25,347 | INFO | 🤖 WEB4 CYCLE - 2026-02-20T21:47:25.347573
+2026-02-20 21:47:25,347 | INFO | ==================================================
+
+2026-02-20 21:47:25,347 | INFO | 🔄 Starting trading cycle...
+2026-02-21 04:04:46,280 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 04:04:46,281 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 04:04:46,281 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 04:04:46,281 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 04:04:46,281 | INFO | 
+2026-02-21 04:04:46,281 | INFO |    Agent ID: genesis
+2026-02-21 04:04:46,281 | INFO |    Initial Budget: $100.00
+2026-02-21 04:04:46,281 | INFO |    Paper Trading: True
+2026-02-21 04:04:46,281 | INFO | 
+2026-02-21 04:04:46,281 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 04:04:46,281 | INFO |    Daily Budget: $100.0
+2026-02-21 04:04:46,281 | INFO |    Max Trade: $20.0
+2026-02-21 04:04:46,281 | INFO |    Paper Trading: True
+2026-02-21 04:04:46,282 | INFO | 📂 Loaded 9 agents from registry
+2026-02-21 04:04:46,282 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 04:04:46,282 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 04:04:46,282 | INFO |    Daily burn rate: $8.00
+2026-02-21 04:04:46,282 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 04:04:46,282 | INFO | 🆕 SPAWNED Agent aaeb40a8 (Gen 0)
+2026-02-21 04:04:46,282 | INFO |    Budget: $100.00
+2026-02-21 04:04:46,282 | INFO |    Strategy: volatility_straddle
+2026-02-21 04:04:46,283 | INFO | ✅ All systems initialized
+2026-02-21 04:04:46,283 | INFO | 
+==================================================
+2026-02-21 04:04:46,283 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T04:04:46.283076
+2026-02-21 04:04:46,283 | INFO | ==================================================
+
+2026-02-21 04:04:46,283 | INFO | 🔄 Starting trading cycle...
+2026-02-21 04:05:39,341 | INFO | Price check at 2026-02-21T04:05:39.341632
+2026-02-21 04:05:39,342 | INFO | Price: $45,000.00 | Vol: 0.000000 | Compressed: False
+2026-02-21 04:05:39,343 | INFO | 💰 Running economics cycle...
+2026-02-21 04:05:39,344 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-21 04:05:39,344 | INFO |    Starting Balance: $100.00
+2026-02-21 04:05:39,344 | INFO |    Trading Profits:  $+0.00
+2026-02-21 04:05:39,344 | INFO |    Costs:            $4.00
+2026-02-21 04:05:39,344 | INFO |      - API Calls:    $1.00
+2026-02-21 04:05:39,344 | INFO |      - Compute:      $2.00
+2026-02-21 04:05:39,344 | INFO |      - Storage:      $0.50
+2026-02-21 04:05:39,344 | INFO |      - Network:      $0.50
+2026-02-21 04:05:39,344 | INFO |    Ending Balance:   $96.00
+2026-02-21 04:05:39,344 | INFO |    Sustainability:   0.00x
+2026-02-21 04:05:39,344 | INFO |    Replication Fund: $0.00
+2026-02-21 04:05:39,344 | INFO | 🚨 Burning capital fast - need action!
+2026-02-21 04:05:39,345 | INFO | 💰 Agent aaeb40a8 P&L: $+0.00 | Balance: $100.00
+2026-02-21 04:05:39,345 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-21 (7 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $28.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-28.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-21 04:05:39,345 | INFO | ⛽ Runway: 12.5 days
+2026-02-21 04:05:39,345 | INFO | 
+==================================================
+2026-02-21 04:05:39,345 | INFO | ✅ Cycle complete
+2026-02-21 04:05:39,345 | INFO | ==================================================
+
+2026-02-21 07:04:29,142 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 07:04:29,150 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 07:04:29,151 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 07:04:29,151 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 07:04:29,151 | INFO | 
+2026-02-21 07:04:29,151 | INFO |    Agent ID: genesis
+2026-02-21 07:04:29,151 | INFO |    Initial Budget: $100.00
+2026-02-21 07:04:29,151 | INFO |    Paper Trading: True
+2026-02-21 07:04:29,151 | INFO | 
+2026-02-21 07:04:29,151 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 07:04:29,151 | INFO |    Daily Budget: $100.0
+2026-02-21 07:04:29,151 | INFO |    Max Trade: $20.0
+2026-02-21 07:04:29,152 | INFO |    Paper Trading: True
+2026-02-21 07:04:29,160 | INFO | 📂 Loaded 10 agents from registry
+2026-02-21 07:04:29,160 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 07:04:29,160 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 07:04:29,161 | INFO |    Daily burn rate: $8.00
+2026-02-21 07:04:29,187 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 07:04:29,203 | INFO | 🆕 SPAWNED Agent 97a72a30 (Gen 0)
+2026-02-21 07:04:29,203 | INFO |    Budget: $100.00
+2026-02-21 07:04:29,203 | INFO |    Strategy: volatility_straddle
+2026-02-21 07:04:29,203 | INFO | ✅ All systems initialized
+2026-02-21 07:04:29,203 | INFO | 
+==================================================
+2026-02-21 07:04:29,203 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T07:04:29.203976
+2026-02-21 07:04:29,204 | INFO | ==================================================
+
+2026-02-21 07:04:29,204 | INFO | 🔄 Starting trading cycle...
+2026-02-21 07:22:11,686 | INFO | Price check at 2026-02-21T07:22:11.680251
+2026-02-21 07:22:11,712 | INFO | Price: $45,000.00 | Vol: 0.000000 | Compressed: False
+2026-02-21 07:22:11,733 | INFO | 💰 Running economics cycle...
+2026-02-21 07:22:11,746 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-21 07:22:11,746 | INFO |    Starting Balance: $100.00
+2026-02-21 07:22:11,746 | INFO |    Trading Profits:  $+0.00
+2026-02-21 07:22:11,746 | INFO |    Costs:            $4.00
+2026-02-21 07:22:11,746 | INFO |      - API Calls:    $1.00
+2026-02-21 07:22:11,746 | INFO |      - Compute:      $2.00
+2026-02-21 07:22:11,747 | INFO |      - Storage:      $0.50
+2026-02-21 07:22:11,747 | INFO |      - Network:      $0.50
+2026-02-21 07:22:11,747 | INFO |    Ending Balance:   $96.00
+2026-02-21 07:22:11,747 | INFO |    Sustainability:   0.00x
+2026-02-21 07:22:11,747 | INFO |    Replication Fund: $0.00
+2026-02-21 07:22:11,747 | INFO | 🚨 Burning capital fast - need action!
+2026-02-21 07:22:11,748 | INFO | 💰 Agent 97a72a30 P&L: $+0.00 | Balance: $100.00
+2026-02-21 07:22:11,748 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-21 (8 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $32.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-32.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-21 07:22:11,748 | INFO | ⛽ Runway: 12.5 days
+2026-02-21 07:22:11,748 | INFO | 
+==================================================
+2026-02-21 07:22:11,749 | INFO | ✅ Cycle complete
+2026-02-21 07:22:11,749 | INFO | ==================================================
+
+2026-02-21 07:23:16,771 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 07:23:16,771 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 07:23:16,771 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 07:23:16,771 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 07:23:16,771 | INFO | 
+2026-02-21 07:23:16,771 | INFO |    Agent ID: genesis
+2026-02-21 07:23:16,771 | INFO |    Initial Budget: $100.00
+2026-02-21 07:23:16,771 | INFO |    Paper Trading: True
+2026-02-21 07:23:16,772 | INFO | 
+2026-02-21 07:23:16,772 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 07:23:16,772 | INFO |    Daily Budget: $100.0
+2026-02-21 07:23:16,772 | INFO |    Max Trade: $20.0
+2026-02-21 07:23:16,772 | INFO |    Paper Trading: True
+2026-02-21 07:23:16,774 | INFO | 📂 Loaded 11 agents from registry
+2026-02-21 07:23:16,774 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 07:23:16,774 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 07:23:16,774 | INFO |    Daily burn rate: $8.00
+2026-02-21 07:23:16,774 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 07:23:16,775 | INFO | 🆕 SPAWNED Agent c01deb15 (Gen 0)
+2026-02-21 07:23:16,775 | INFO |    Budget: $100.00
+2026-02-21 07:23:16,775 | INFO |    Strategy: volatility_straddle
+2026-02-21 07:23:16,775 | INFO | ✅ All systems initialized
+2026-02-21 07:23:16,776 | INFO | 
+==================================================
+2026-02-21 07:23:16,776 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T07:23:16.776168
+2026-02-21 07:23:16,776 | INFO | ==================================================
+
+2026-02-21 07:23:16,776 | INFO | 🔄 Starting trading cycle...
+2026-02-21 10:15:46,843 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 10:15:46,843 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 10:15:46,843 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 10:15:46,843 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 10:15:46,843 | INFO | 
+2026-02-21 10:15:46,843 | INFO |    Agent ID: genesis
+2026-02-21 10:15:46,843 | INFO |    Initial Budget: $100.00
+2026-02-21 10:15:46,843 | INFO |    Paper Trading: True
+2026-02-21 10:15:46,843 | INFO | 
+2026-02-21 10:15:46,844 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 10:15:46,844 | INFO |    Daily Budget: $100.0
+2026-02-21 10:15:46,844 | INFO |    Max Trade: $20.0
+2026-02-21 10:15:46,844 | INFO |    Paper Trading: True
+2026-02-21 10:15:46,844 | INFO | 📂 Loaded 12 agents from registry
+2026-02-21 10:15:46,844 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 10:15:46,844 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 10:15:46,844 | INFO |    Daily burn rate: $8.00
+2026-02-21 10:15:46,845 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 10:15:46,845 | INFO | 🆕 SPAWNED Agent 19fb5a9d (Gen 0)
+2026-02-21 10:15:46,845 | INFO |    Budget: $100.00
+2026-02-21 10:15:46,845 | INFO |    Strategy: volatility_straddle
+2026-02-21 10:15:46,845 | INFO | ✅ All systems initialized
+2026-02-21 10:15:46,845 | INFO | 
+==================================================
+2026-02-21 10:15:46,845 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T10:15:46.845980
+2026-02-21 10:15:46,846 | INFO | ==================================================
+
+2026-02-21 10:15:46,846 | INFO | 🔄 Starting trading cycle...
+2026-02-21 10:16:16,890 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-21 10:16:16,892 | ERROR | Failed to get price, skipping cycle
+2026-02-21 10:16:16,892 | INFO | 💰 Running economics cycle...
+2026-02-21 10:16:16,895 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-21 10:16:16,895 | INFO |    Starting Balance: $100.00
+2026-02-21 10:16:16,895 | INFO |    Trading Profits:  $+0.00
+2026-02-21 10:16:16,895 | INFO |    Costs:            $4.00
+2026-02-21 10:16:16,895 | INFO |      - API Calls:    $1.00
+2026-02-21 10:16:16,895 | INFO |      - Compute:      $2.00
+2026-02-21 10:16:16,895 | INFO |      - Storage:      $0.50
+2026-02-21 10:16:16,895 | INFO |      - Network:      $0.50
+2026-02-21 10:16:16,895 | INFO |    Ending Balance:   $96.00
+2026-02-21 10:16:16,895 | INFO |    Sustainability:   0.00x
+2026-02-21 10:16:16,895 | INFO |    Replication Fund: $0.00
+2026-02-21 10:16:16,895 | INFO | 🚨 Burning capital fast - need action!
+2026-02-21 10:16:16,896 | INFO | 💰 Agent 19fb5a9d P&L: $+0.00 | Balance: $100.00
+2026-02-21 10:16:16,896 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-21 (9 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $36.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-36.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-21 10:16:16,896 | INFO | ⛽ Runway: 12.5 days
+2026-02-21 10:16:16,896 | INFO | 
+==================================================
+2026-02-21 10:16:16,896 | INFO | ✅ Cycle complete
+2026-02-21 10:16:16,896 | INFO | ==================================================
+
+2026-02-21 10:16:27,906 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 10:16:27,906 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 10:16:27,906 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 10:16:27,906 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 10:16:27,906 | INFO | 
+2026-02-21 10:16:27,906 | INFO |    Agent ID: genesis
+2026-02-21 10:16:27,906 | INFO |    Initial Budget: $100.00
+2026-02-21 10:16:27,907 | INFO |    Paper Trading: True
+2026-02-21 10:16:27,907 | INFO | 
+2026-02-21 10:16:27,907 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 10:16:27,907 | INFO |    Daily Budget: $100.0
+2026-02-21 10:16:27,907 | INFO |    Max Trade: $20.0
+2026-02-21 10:16:27,907 | INFO |    Paper Trading: True
+2026-02-21 10:16:27,907 | INFO | 📂 Loaded 13 agents from registry
+2026-02-21 10:16:27,907 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 10:16:27,907 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 10:16:27,907 | INFO |    Daily burn rate: $8.00
+2026-02-21 10:16:27,908 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 10:16:27,909 | INFO | 🆕 SPAWNED Agent ff62b2d2 (Gen 0)
+2026-02-21 10:16:27,909 | INFO |    Budget: $100.00
+2026-02-21 10:16:27,909 | INFO |    Strategy: volatility_straddle
+2026-02-21 10:16:27,909 | INFO | ✅ All systems initialized
+2026-02-21 10:16:27,909 | INFO | 
+==================================================
+2026-02-21 10:16:27,909 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T10:16:27.909248
+2026-02-21 10:16:27,909 | INFO | ==================================================
+
+2026-02-21 10:16:27,909 | INFO | 🔄 Starting trading cycle...
+2026-02-21 10:16:57,941 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-21 10:16:57,944 | ERROR | Failed to get price, skipping cycle
+2026-02-21 10:16:57,944 | INFO | 💰 Running economics cycle...
+2026-02-21 10:16:57,947 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-21 10:16:57,948 | INFO |    Starting Balance: $100.00
+2026-02-21 10:16:57,948 | INFO |    Trading Profits:  $+0.00
+2026-02-21 10:16:57,948 | INFO |    Costs:            $4.00
+2026-02-21 10:16:57,948 | INFO |      - API Calls:    $1.00
+2026-02-21 10:16:57,948 | INFO |      - Compute:      $2.00
+2026-02-21 10:16:57,948 | INFO |      - Storage:      $0.50
+2026-02-21 10:16:57,948 | INFO |      - Network:      $0.50
+2026-02-21 10:16:57,948 | INFO |    Ending Balance:   $96.00
+2026-02-21 10:16:57,949 | INFO |    Sustainability:   0.00x
+2026-02-21 10:16:57,949 | INFO |    Replication Fund: $0.00
+2026-02-21 10:16:57,949 | INFO | 🚨 Burning capital fast - need action!
+2026-02-21 10:16:57,951 | INFO | 💰 Agent ff62b2d2 P&L: $+0.00 | Balance: $100.00
+2026-02-21 10:16:57,953 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-21 (10 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $40.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-40.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-21 10:16:57,953 | INFO | ⛽ Runway: 12.5 days
+2026-02-21 10:16:57,953 | INFO | 
+==================================================
+2026-02-21 10:16:57,953 | INFO | ✅ Cycle complete
+2026-02-21 10:16:57,953 | INFO | ==================================================
+
+2026-02-21 10:36:12,858 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 10:36:12,858 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 10:36:12,858 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 10:36:12,858 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 10:36:12,858 | INFO | 
+2026-02-21 10:36:12,858 | INFO |    Agent ID: genesis
+2026-02-21 10:36:12,859 | INFO |    Initial Budget: $100.00
+2026-02-21 10:36:12,859 | INFO |    Paper Trading: True
+2026-02-21 10:36:12,859 | INFO | 
+2026-02-21 10:36:12,859 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 10:36:12,859 | INFO |    Daily Budget: $100.0
+2026-02-21 10:36:12,859 | INFO |    Max Trade: $20.0
+2026-02-21 10:36:12,859 | INFO |    Paper Trading: True
+2026-02-21 10:36:12,859 | INFO | 📂 Loaded 14 agents from registry
+2026-02-21 10:36:12,859 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 10:36:12,859 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 10:36:12,859 | INFO |    Daily burn rate: $8.00
+2026-02-21 10:36:12,860 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 10:36:12,860 | INFO | 🆕 SPAWNED Agent 41d4d5bd (Gen 0)
+2026-02-21 10:36:12,860 | INFO |    Budget: $100.00
+2026-02-21 10:36:12,861 | INFO |    Strategy: volatility_straddle
+2026-02-21 10:36:12,861 | INFO | ✅ All systems initialized
+2026-02-21 10:36:12,861 | INFO | 
+==================================================
+2026-02-21 10:36:12,861 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T10:36:12.861069
+2026-02-21 10:36:12,861 | INFO | ==================================================
+
+2026-02-21 10:36:12,861 | INFO | 🔄 Starting trading cycle...
+2026-02-21 10:36:23,774 | INFO | Price check at 2026-02-21T10:36:23.774643
+2026-02-21 10:36:23,775 | INFO | Price: $45,000.00 | Vol: 0.000000 | Compressed: False
+2026-02-21 10:36:23,778 | INFO | 💰 Running economics cycle...
+2026-02-21 10:36:23,781 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-21 10:36:23,781 | INFO |    Starting Balance: $100.00
+2026-02-21 10:36:23,781 | INFO |    Trading Profits:  $+0.00
+2026-02-21 10:36:23,781 | INFO |    Costs:            $4.00
+2026-02-21 10:36:23,781 | INFO |      - API Calls:    $1.00
+2026-02-21 10:36:23,781 | INFO |      - Compute:      $2.00
+2026-02-21 10:36:23,781 | INFO |      - Storage:      $0.50
+2026-02-21 10:36:23,781 | INFO |      - Network:      $0.50
+2026-02-21 10:36:23,781 | INFO |    Ending Balance:   $96.00
+2026-02-21 10:36:23,781 | INFO |    Sustainability:   0.00x
+2026-02-21 10:36:23,781 | INFO |    Replication Fund: $0.00
+2026-02-21 10:36:23,781 | INFO | 🚨 Burning capital fast - need action!
+2026-02-21 10:36:23,782 | INFO | 💰 Agent 41d4d5bd P&L: $+0.00 | Balance: $100.00
+2026-02-21 10:36:23,783 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-21 (11 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $44.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-44.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-21 10:36:23,783 | INFO | ⛽ Runway: 12.5 days
+2026-02-21 10:36:23,783 | INFO | 
+==================================================
+2026-02-21 10:36:23,783 | INFO | ✅ Cycle complete
+2026-02-21 10:36:23,783 | INFO | ==================================================
+
+2026-02-21 13:18:30,769 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 13:18:30,770 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 13:18:30,770 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 13:18:30,770 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 13:18:30,770 | INFO | 
+2026-02-21 13:18:30,770 | INFO |    Agent ID: genesis
+2026-02-21 13:18:30,770 | INFO |    Initial Budget: $100.00
+2026-02-21 13:18:30,770 | INFO |    Paper Trading: True
+2026-02-21 13:18:30,770 | INFO | 
+2026-02-21 13:18:30,770 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 13:18:30,770 | INFO |    Daily Budget: $100.0
+2026-02-21 13:18:30,770 | INFO |    Max Trade: $20.0
+2026-02-21 13:18:30,770 | INFO |    Paper Trading: True
+2026-02-21 13:18:30,771 | INFO | 📂 Loaded 15 agents from registry
+2026-02-21 13:18:30,771 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 13:18:30,771 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 13:18:30,771 | INFO |    Daily burn rate: $8.00
+2026-02-21 13:18:30,771 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 13:18:30,771 | INFO | 🆕 SPAWNED Agent 2667a4fa (Gen 0)
+2026-02-21 13:18:30,771 | INFO |    Budget: $100.00
+2026-02-21 13:18:30,771 | INFO |    Strategy: volatility_straddle
+2026-02-21 13:18:30,771 | INFO | ✅ All systems initialized
+2026-02-21 13:18:30,772 | INFO | 
+==================================================
+2026-02-21 13:18:30,772 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T13:18:30.772032
+2026-02-21 13:18:30,772 | INFO | ==================================================
+
+2026-02-21 13:18:30,772 | INFO | 🔄 Starting trading cycle...
+2026-02-21 13:18:38,447 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 13:18:38,448 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 13:18:38,448 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 13:18:38,448 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 13:18:38,448 | INFO | 
+2026-02-21 13:18:38,448 | INFO |    Agent ID: genesis
+2026-02-21 13:18:38,448 | INFO |    Initial Budget: $100.00
+2026-02-21 13:18:38,448 | INFO |    Paper Trading: True
+2026-02-21 13:18:38,448 | INFO | 
+2026-02-21 13:18:38,448 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 13:18:38,448 | INFO |    Daily Budget: $100.0
+2026-02-21 13:18:38,448 | INFO |    Max Trade: $20.0
+2026-02-21 13:18:38,448 | INFO |    Paper Trading: True
+2026-02-21 13:18:38,449 | INFO | 📂 Loaded 16 agents from registry
+2026-02-21 13:18:38,449 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 13:18:38,449 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 13:18:38,449 | INFO |    Daily burn rate: $8.00
+2026-02-21 13:18:38,449 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 13:18:38,449 | INFO | 🆕 SPAWNED Agent 7867393d (Gen 0)
+2026-02-21 13:18:38,449 | INFO |    Budget: $100.00
+2026-02-21 13:18:38,449 | INFO |    Strategy: volatility_straddle
+2026-02-21 13:18:38,449 | INFO | ✅ All systems initialized
+2026-02-21 13:18:38,449 | INFO | 
+==================================================
+2026-02-21 13:18:38,450 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T13:18:38.449999
+2026-02-21 13:18:38,450 | INFO | ==================================================
+
+2026-02-21 13:18:38,450 | INFO | 🔄 Starting trading cycle...
+2026-02-21 16:39:38,064 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 16:39:38,065 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 16:39:38,065 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 16:39:38,065 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 16:39:38,065 | INFO | 
+2026-02-21 16:39:38,065 | INFO |    Agent ID: genesis
+2026-02-21 16:39:38,065 | INFO |    Initial Budget: $100.00
+2026-02-21 16:39:38,065 | INFO |    Paper Trading: True
+2026-02-21 16:39:38,065 | INFO | 
+2026-02-21 16:39:38,065 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 16:39:38,065 | INFO |    Daily Budget: $100.0
+2026-02-21 16:39:38,065 | INFO |    Max Trade: $20.0
+2026-02-21 16:39:38,065 | INFO |    Paper Trading: True
+2026-02-21 16:39:38,066 | INFO | 📂 Loaded 17 agents from registry
+2026-02-21 16:39:38,066 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 16:39:38,066 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 16:39:38,066 | INFO |    Daily burn rate: $8.00
+2026-02-21 16:39:38,066 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 16:39:38,066 | INFO | 🆕 SPAWNED Agent 9761ee54 (Gen 0)
+2026-02-21 16:39:38,066 | INFO |    Budget: $100.00
+2026-02-21 16:39:38,066 | INFO |    Strategy: volatility_straddle
+2026-02-21 16:39:38,066 | INFO | ✅ All systems initialized
+2026-02-21 16:39:38,066 | INFO | 
+==================================================
+2026-02-21 16:39:38,066 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T16:39:38.066973
+2026-02-21 16:39:38,066 | INFO | ==================================================
+
+2026-02-21 16:39:38,067 | INFO | 🔄 Starting trading cycle...
+2026-02-21 17:16:11,593 | INFO | Price check at 2026-02-21T17:16:11.593694
+2026-02-21 17:16:11,594 | INFO | Price: $45,000.00 | Vol: 0.000000 | Compressed: False
+2026-02-21 17:16:11,595 | INFO | 💰 Running economics cycle...
+2026-02-21 17:16:11,596 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-21 17:16:11,596 | INFO |    Starting Balance: $100.00
+2026-02-21 17:16:11,596 | INFO |    Trading Profits:  $+0.00
+2026-02-21 17:16:11,596 | INFO |    Costs:            $4.00
+2026-02-21 17:16:11,596 | INFO |      - API Calls:    $1.00
+2026-02-21 17:16:11,596 | INFO |      - Compute:      $2.00
+2026-02-21 17:16:11,596 | INFO |      - Storage:      $0.50
+2026-02-21 17:16:11,596 | INFO |      - Network:      $0.50
+2026-02-21 17:16:11,596 | INFO |    Ending Balance:   $96.00
+2026-02-21 17:16:11,596 | INFO |    Sustainability:   0.00x
+2026-02-21 17:16:11,596 | INFO |    Replication Fund: $0.00
+2026-02-21 17:16:11,596 | INFO | 🚨 Burning capital fast - need action!
+2026-02-21 17:16:11,597 | INFO | 💰 Agent 9761ee54 P&L: $+0.00 | Balance: $100.00
+2026-02-21 17:16:11,597 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-21 (12 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $48.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-48.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-21 17:16:11,597 | INFO | ⛽ Runway: 12.5 days
+2026-02-21 17:16:11,597 | INFO | 
+==================================================
+2026-02-21 17:16:11,597 | INFO | ✅ Cycle complete
+2026-02-21 17:16:11,597 | INFO | ==================================================
+
+2026-02-21 20:43:36,980 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-21 20:43:36,981 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-21 20:43:36,981 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-21 20:43:36,981 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-21 20:43:36,981 | INFO | 
+2026-02-21 20:43:36,981 | INFO |    Agent ID: genesis
+2026-02-21 20:43:36,981 | INFO |    Initial Budget: $100.00
+2026-02-21 20:43:36,981 | INFO |    Paper Trading: True
+2026-02-21 20:43:36,981 | INFO | 
+2026-02-21 20:43:36,981 | INFO | 🤖 Web4 Bot initialized
+2026-02-21 20:43:36,981 | INFO |    Daily Budget: $100.0
+2026-02-21 20:43:36,981 | INFO |    Max Trade: $20.0
+2026-02-21 20:43:36,981 | INFO |    Paper Trading: True
+2026-02-21 20:43:36,981 | INFO | 📂 Loaded 18 agents from registry
+2026-02-21 20:43:36,982 | INFO | 🧬 Web4 Replication System initialized
+2026-02-21 20:43:36,982 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-21 20:43:36,982 | INFO |    Daily burn rate: $8.00
+2026-02-21 20:43:36,982 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-21 20:43:36,982 | INFO | 🆕 SPAWNED Agent 9365a308 (Gen 0)
+2026-02-21 20:43:36,982 | INFO |    Budget: $100.00
+2026-02-21 20:43:36,982 | INFO |    Strategy: volatility_straddle
+2026-02-21 20:43:36,982 | INFO | ✅ All systems initialized
+2026-02-21 20:43:36,982 | INFO | 
+==================================================
+2026-02-21 20:43:36,982 | INFO | 🤖 WEB4 CYCLE - 2026-02-21T20:43:36.982898
+2026-02-21 20:43:36,982 | INFO | ==================================================
+
+2026-02-21 20:43:36,982 | INFO | 🔄 Starting trading cycle...
+2026-02-23 04:27:17,561 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 04:27:17,561 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 04:27:17,561 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 04:27:17,561 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 04:27:17,561 | INFO | 
+2026-02-23 04:27:17,561 | INFO |    Agent ID: genesis
+2026-02-23 04:27:17,561 | INFO |    Initial Budget: $100.00
+2026-02-23 04:27:17,561 | INFO |    Paper Trading: True
+2026-02-23 04:27:17,561 | INFO | 
+2026-02-23 04:27:17,562 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 04:27:17,562 | INFO |    Daily Budget: $100.0
+2026-02-23 04:27:17,562 | INFO |    Max Trade: $20.0
+2026-02-23 04:27:17,562 | INFO |    Paper Trading: True
+2026-02-23 04:27:17,562 | INFO | 📂 Loaded 19 agents from registry
+2026-02-23 04:27:17,562 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 04:27:17,562 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 04:27:17,562 | INFO |    Daily burn rate: $8.00
+2026-02-23 04:27:17,563 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 04:27:17,564 | INFO | 🆕 SPAWNED Agent 6421572a (Gen 0)
+2026-02-23 04:27:17,564 | INFO |    Budget: $100.00
+2026-02-23 04:27:17,564 | INFO |    Strategy: volatility_straddle
+2026-02-23 04:27:17,564 | INFO | ✅ All systems initialized
+2026-02-23 04:27:17,564 | INFO | 
+==================================================
+2026-02-23 04:27:17,564 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T04:27:17.564706
+2026-02-23 04:27:17,564 | INFO | ==================================================
+
+2026-02-23 04:27:17,564 | INFO | 🔄 Starting trading cycle...
+2026-02-23 04:27:47,580 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 04:27:47,581 | ERROR | Failed to get price, skipping cycle
+2026-02-23 04:27:47,581 | INFO | 💰 Running economics cycle...
+2026-02-23 04:27:47,586 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 04:27:47,586 | INFO |    Starting Balance: $100.00
+2026-02-23 04:27:47,586 | INFO |    Trading Profits:  $+0.00
+2026-02-23 04:27:47,586 | INFO |    Costs:            $4.00
+2026-02-23 04:27:47,586 | INFO |      - API Calls:    $1.00
+2026-02-23 04:27:47,586 | INFO |      - Compute:      $2.00
+2026-02-23 04:27:47,586 | INFO |      - Storage:      $0.50
+2026-02-23 04:27:47,586 | INFO |      - Network:      $0.50
+2026-02-23 04:27:47,586 | INFO |    Ending Balance:   $96.00
+2026-02-23 04:27:47,586 | INFO |    Sustainability:   0.00x
+2026-02-23 04:27:47,588 | INFO |    Replication Fund: $0.00
+2026-02-23 04:27:47,588 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 04:27:47,590 | INFO | 💰 Agent 6421572a P&L: $+0.00 | Balance: $100.00
+2026-02-23 04:27:47,590 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (13 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $52.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-52.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 04:27:47,590 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 04:27:47,590 | INFO | 
+==================================================
+2026-02-23 04:27:47,590 | INFO | ✅ Cycle complete
+2026-02-23 04:27:47,590 | INFO | ==================================================
+
+2026-02-23 08:38:42,764 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 08:38:42,764 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 08:38:42,764 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 08:38:42,765 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 08:38:42,765 | INFO | 
+2026-02-23 08:38:42,765 | INFO |    Agent ID: genesis
+2026-02-23 08:38:42,765 | INFO |    Initial Budget: $100.00
+2026-02-23 08:38:42,765 | INFO |    Paper Trading: True
+2026-02-23 08:38:42,765 | INFO | 
+2026-02-23 08:38:42,765 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 08:38:42,765 | INFO |    Daily Budget: $100.0
+2026-02-23 08:38:42,765 | INFO |    Max Trade: $20.0
+2026-02-23 08:38:42,765 | INFO |    Paper Trading: True
+2026-02-23 08:38:42,765 | INFO | 📂 Loaded 20 agents from registry
+2026-02-23 08:38:42,765 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 08:38:42,765 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 08:38:42,765 | INFO |    Daily burn rate: $8.00
+2026-02-23 08:38:42,766 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 08:38:42,766 | INFO | 🆕 SPAWNED Agent 302d6aff (Gen 0)
+2026-02-23 08:38:42,766 | INFO |    Budget: $100.00
+2026-02-23 08:38:42,766 | INFO |    Strategy: volatility_straddle
+2026-02-23 08:38:42,766 | INFO | ✅ All systems initialized
+2026-02-23 08:38:42,766 | INFO | 
+==================================================
+2026-02-23 08:38:42,766 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T08:38:42.766941
+2026-02-23 08:38:42,766 | INFO | ==================================================
+
+2026-02-23 08:38:42,766 | INFO | 🔄 Starting trading cycle...
+2026-02-23 09:00:00,890 | INFO | Price check at 2026-02-23T09:00:00.890049
+2026-02-23 09:00:00,890 | INFO | Price: $45,000.00 | Vol: 0.000000 | Compressed: False
+2026-02-23 09:00:00,892 | INFO | 💰 Running economics cycle...
+2026-02-23 09:00:00,895 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 09:00:00,895 | INFO |    Starting Balance: $100.00
+2026-02-23 09:00:00,895 | INFO |    Trading Profits:  $+0.00
+2026-02-23 09:00:00,895 | INFO |    Costs:            $4.00
+2026-02-23 09:00:00,895 | INFO |      - API Calls:    $1.00
+2026-02-23 09:00:00,895 | INFO |      - Compute:      $2.00
+2026-02-23 09:00:00,895 | INFO |      - Storage:      $0.50
+2026-02-23 09:00:00,895 | INFO |      - Network:      $0.50
+2026-02-23 09:00:00,895 | INFO |    Ending Balance:   $96.00
+2026-02-23 09:00:00,895 | INFO |    Sustainability:   0.00x
+2026-02-23 09:00:00,895 | INFO |    Replication Fund: $0.00
+2026-02-23 09:00:00,895 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 09:00:00,896 | INFO | 💰 Agent 302d6aff P&L: $+0.00 | Balance: $100.00
+2026-02-23 09:00:00,897 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (14 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $56.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-56.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 09:00:00,897 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 09:00:00,897 | INFO | 
+==================================================
+2026-02-23 09:00:00,897 | INFO | ✅ Cycle complete
+2026-02-23 09:00:00,897 | INFO | ==================================================
+
+2026-02-23 10:03:10,959 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 10:03:10,959 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 10:03:10,959 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 10:03:10,959 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 10:03:10,959 | INFO | 
+2026-02-23 10:03:10,959 | INFO |    Agent ID: genesis
+2026-02-23 10:03:10,959 | INFO |    Initial Budget: $100.00
+2026-02-23 10:03:10,959 | INFO |    Paper Trading: True
+2026-02-23 10:03:10,959 | INFO | 
+2026-02-23 10:03:10,959 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 10:03:10,959 | INFO |    Daily Budget: $100.0
+2026-02-23 10:03:10,959 | INFO |    Max Trade: $20.0
+2026-02-23 10:03:10,959 | INFO |    Paper Trading: True
+2026-02-23 10:03:10,960 | INFO | 📂 Loaded 21 agents from registry
+2026-02-23 10:03:10,960 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 10:03:10,960 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 10:03:10,960 | INFO |    Daily burn rate: $8.00
+2026-02-23 10:03:10,960 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 10:03:10,961 | INFO | 🆕 SPAWNED Agent add3ff3b (Gen 0)
+2026-02-23 10:03:10,961 | INFO |    Budget: $100.00
+2026-02-23 10:03:10,961 | INFO |    Strategy: volatility_straddle
+2026-02-23 10:03:10,961 | INFO | ✅ All systems initialized
+2026-02-23 10:03:10,961 | INFO | 
+==================================================
+2026-02-23 10:03:10,961 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T10:03:10.961539
+2026-02-23 10:03:10,961 | INFO | ==================================================
+
+2026-02-23 10:03:10,961 | INFO | 🔄 Starting trading cycle...
+2026-02-23 10:03:40,975 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 10:03:40,977 | ERROR | Failed to get price, skipping cycle
+2026-02-23 10:03:40,977 | INFO | 💰 Running economics cycle...
+2026-02-23 10:03:40,980 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 10:03:40,980 | INFO |    Starting Balance: $100.00
+2026-02-23 10:03:40,980 | INFO |    Trading Profits:  $+0.00
+2026-02-23 10:03:40,980 | INFO |    Costs:            $4.00
+2026-02-23 10:03:40,980 | INFO |      - API Calls:    $1.00
+2026-02-23 10:03:40,980 | INFO |      - Compute:      $2.00
+2026-02-23 10:03:40,980 | INFO |      - Storage:      $0.50
+2026-02-23 10:03:40,980 | INFO |      - Network:      $0.50
+2026-02-23 10:03:40,980 | INFO |    Ending Balance:   $96.00
+2026-02-23 10:03:40,980 | INFO |    Sustainability:   0.00x
+2026-02-23 10:03:40,980 | INFO |    Replication Fund: $0.00
+2026-02-23 10:03:40,980 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 10:03:40,982 | INFO | 💰 Agent add3ff3b P&L: $+0.00 | Balance: $100.00
+2026-02-23 10:03:40,982 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (15 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $60.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-60.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 10:03:40,982 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 10:03:40,982 | INFO | 
+==================================================
+2026-02-23 10:03:40,982 | INFO | ✅ Cycle complete
+2026-02-23 10:03:40,983 | INFO | ==================================================
+
+2026-02-23 10:04:11,838 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 10:04:11,838 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 10:04:11,838 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 10:04:11,838 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 10:04:11,838 | INFO | 
+2026-02-23 10:04:11,838 | INFO |    Agent ID: genesis
+2026-02-23 10:04:11,838 | INFO |    Initial Budget: $100.00
+2026-02-23 10:04:11,838 | INFO |    Paper Trading: True
+2026-02-23 10:04:11,838 | INFO | 
+2026-02-23 10:04:11,838 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 10:04:11,838 | INFO |    Daily Budget: $100.0
+2026-02-23 10:04:11,838 | INFO |    Max Trade: $20.0
+2026-02-23 10:04:11,838 | INFO |    Paper Trading: True
+2026-02-23 10:04:11,839 | INFO | 📂 Loaded 22 agents from registry
+2026-02-23 10:04:11,839 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 10:04:11,839 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 10:04:11,839 | INFO |    Daily burn rate: $8.00
+2026-02-23 10:04:11,839 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 10:04:11,842 | INFO | 🆕 SPAWNED Agent 35b432ec (Gen 0)
+2026-02-23 10:04:11,842 | INFO |    Budget: $100.00
+2026-02-23 10:04:11,842 | INFO |    Strategy: volatility_straddle
+2026-02-23 10:04:11,842 | INFO | ✅ All systems initialized
+2026-02-23 10:04:11,842 | INFO | 
+==================================================
+2026-02-23 10:04:11,842 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T10:04:11.842185
+2026-02-23 10:04:11,842 | INFO | ==================================================
+
+2026-02-23 10:04:11,842 | INFO | 🔄 Starting trading cycle...
+2026-02-23 10:04:41,865 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 10:04:41,867 | ERROR | Failed to get price, skipping cycle
+2026-02-23 10:04:41,867 | INFO | 💰 Running economics cycle...
+2026-02-23 10:04:41,870 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 10:04:41,871 | INFO |    Starting Balance: $100.00
+2026-02-23 10:04:41,871 | INFO |    Trading Profits:  $+0.00
+2026-02-23 10:04:41,871 | INFO |    Costs:            $4.00
+2026-02-23 10:04:41,871 | INFO |      - API Calls:    $1.00
+2026-02-23 10:04:41,871 | INFO |      - Compute:      $2.00
+2026-02-23 10:04:41,871 | INFO |      - Storage:      $0.50
+2026-02-23 10:04:41,872 | INFO |      - Network:      $0.50
+2026-02-23 10:04:41,872 | INFO |    Ending Balance:   $96.00
+2026-02-23 10:04:41,872 | INFO |    Sustainability:   0.00x
+2026-02-23 10:04:41,872 | INFO |    Replication Fund: $0.00
+2026-02-23 10:04:41,872 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 10:04:41,874 | INFO | 💰 Agent 35b432ec P&L: $+0.00 | Balance: $100.00
+2026-02-23 10:04:41,874 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (16 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $64.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-64.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 10:04:41,874 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 10:04:41,874 | INFO | 
+==================================================
+2026-02-23 10:04:41,874 | INFO | ✅ Cycle complete
+2026-02-23 10:04:41,874 | INFO | ==================================================
+
+2026-02-23 10:36:20,205 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 10:36:20,205 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 10:36:20,206 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 10:36:20,206 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 10:36:20,206 | INFO | 
+2026-02-23 10:36:20,206 | INFO |    Agent ID: genesis
+2026-02-23 10:36:20,206 | INFO |    Initial Budget: $100.00
+2026-02-23 10:36:20,206 | INFO |    Paper Trading: True
+2026-02-23 10:36:20,206 | INFO | 
+2026-02-23 10:36:20,206 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 10:36:20,206 | INFO |    Daily Budget: $100.0
+2026-02-23 10:36:20,206 | INFO |    Max Trade: $20.0
+2026-02-23 10:36:20,206 | INFO |    Paper Trading: True
+2026-02-23 10:36:20,206 | INFO | 📂 Loaded 23 agents from registry
+2026-02-23 10:36:20,206 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 10:36:20,206 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 10:36:20,206 | INFO |    Daily burn rate: $8.00
+2026-02-23 10:36:20,207 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 10:36:20,207 | INFO | 🆕 SPAWNED Agent b7123683 (Gen 0)
+2026-02-23 10:36:20,207 | INFO |    Budget: $100.00
+2026-02-23 10:36:20,207 | INFO |    Strategy: volatility_straddle
+2026-02-23 10:36:20,207 | INFO | ✅ All systems initialized
+2026-02-23 10:36:20,207 | INFO | 
+==================================================
+2026-02-23 10:36:20,207 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T10:36:20.207843
+2026-02-23 10:36:20,207 | INFO | ==================================================
+
+2026-02-23 10:36:20,207 | INFO | 🔄 Starting trading cycle...
+2026-02-23 10:36:50,216 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 10:36:50,218 | ERROR | Failed to get price, skipping cycle
+2026-02-23 10:36:50,218 | INFO | 💰 Running economics cycle...
+2026-02-23 10:36:50,221 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 10:36:50,221 | INFO |    Starting Balance: $100.00
+2026-02-23 10:36:50,222 | INFO |    Trading Profits:  $+0.00
+2026-02-23 10:36:50,222 | INFO |    Costs:            $4.00
+2026-02-23 10:36:50,222 | INFO |      - API Calls:    $1.00
+2026-02-23 10:36:50,222 | INFO |      - Compute:      $2.00
+2026-02-23 10:36:50,222 | INFO |      - Storage:      $0.50
+2026-02-23 10:36:50,222 | INFO |      - Network:      $0.50
+2026-02-23 10:36:50,222 | INFO |    Ending Balance:   $96.00
+2026-02-23 10:36:50,222 | INFO |    Sustainability:   0.00x
+2026-02-23 10:36:50,222 | INFO |    Replication Fund: $0.00
+2026-02-23 10:36:50,222 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 10:36:50,225 | INFO | 💰 Agent b7123683 P&L: $+0.00 | Balance: $100.00
+2026-02-23 10:36:50,226 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (17 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $68.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-68.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 10:36:50,226 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 10:36:50,226 | INFO | 
+==================================================
+2026-02-23 10:36:50,226 | INFO | ✅ Cycle complete
+2026-02-23 10:36:50,226 | INFO | ==================================================
+
+2026-02-23 11:36:10,595 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 11:36:10,596 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 11:36:10,596 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 11:36:10,596 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 11:36:10,596 | INFO | 
+2026-02-23 11:36:10,596 | INFO |    Agent ID: genesis
+2026-02-23 11:36:10,596 | INFO |    Initial Budget: $100.00
+2026-02-23 11:36:10,596 | INFO |    Paper Trading: True
+2026-02-23 11:36:10,596 | INFO | 
+2026-02-23 11:36:10,596 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 11:36:10,596 | INFO |    Daily Budget: $100.0
+2026-02-23 11:36:10,596 | INFO |    Max Trade: $20.0
+2026-02-23 11:36:10,596 | INFO |    Paper Trading: True
+2026-02-23 11:36:10,597 | INFO | 📂 Loaded 24 agents from registry
+2026-02-23 11:36:10,597 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 11:36:10,597 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 11:36:10,597 | INFO |    Daily burn rate: $8.00
+2026-02-23 11:36:10,597 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 11:36:10,598 | INFO | 🆕 SPAWNED Agent 90a4cdda (Gen 0)
+2026-02-23 11:36:10,598 | INFO |    Budget: $100.00
+2026-02-23 11:36:10,598 | INFO |    Strategy: volatility_straddle
+2026-02-23 11:36:10,598 | INFO | ✅ All systems initialized
+2026-02-23 11:36:10,598 | INFO | 
+==================================================
+2026-02-23 11:36:10,598 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T11:36:10.598746
+2026-02-23 11:36:10,598 | INFO | ==================================================
+
+2026-02-23 11:36:10,598 | INFO | 🔄 Starting trading cycle...
+2026-02-23 11:36:40,607 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 11:36:40,610 | ERROR | Failed to get price, skipping cycle
+2026-02-23 11:36:40,610 | INFO | 💰 Running economics cycle...
+2026-02-23 11:36:40,615 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 11:36:40,616 | INFO |    Starting Balance: $100.00
+2026-02-23 11:36:40,616 | INFO |    Trading Profits:  $+0.00
+2026-02-23 11:36:40,616 | INFO |    Costs:            $4.00
+2026-02-23 11:36:40,616 | INFO |      - API Calls:    $1.00
+2026-02-23 11:36:40,616 | INFO |      - Compute:      $2.00
+2026-02-23 11:36:40,616 | INFO |      - Storage:      $0.50
+2026-02-23 11:36:40,616 | INFO |      - Network:      $0.50
+2026-02-23 11:36:40,616 | INFO |    Ending Balance:   $96.00
+2026-02-23 11:36:40,616 | INFO |    Sustainability:   0.00x
+2026-02-23 11:36:40,616 | INFO |    Replication Fund: $0.00
+2026-02-23 11:36:40,616 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 11:36:40,618 | INFO | 💰 Agent 90a4cdda P&L: $+0.00 | Balance: $100.00
+2026-02-23 11:36:40,620 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (18 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $72.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-72.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 11:36:40,620 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 11:36:40,620 | INFO | 
+==================================================
+2026-02-23 11:36:40,620 | INFO | ✅ Cycle complete
+2026-02-23 11:36:40,620 | INFO | ==================================================
+
+2026-02-23 12:36:06,579 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 12:36:06,580 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 12:36:06,580 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 12:36:06,580 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 12:36:06,580 | INFO | 
+2026-02-23 12:36:06,580 | INFO |    Agent ID: genesis
+2026-02-23 12:36:06,580 | INFO |    Initial Budget: $100.00
+2026-02-23 12:36:06,580 | INFO |    Paper Trading: True
+2026-02-23 12:36:06,580 | INFO | 
+2026-02-23 12:36:06,580 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 12:36:06,580 | INFO |    Daily Budget: $100.0
+2026-02-23 12:36:06,580 | INFO |    Max Trade: $20.0
+2026-02-23 12:36:06,580 | INFO |    Paper Trading: True
+2026-02-23 12:36:06,580 | INFO | 📂 Loaded 25 agents from registry
+2026-02-23 12:36:06,580 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 12:36:06,580 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 12:36:06,580 | INFO |    Daily burn rate: $8.00
+2026-02-23 12:36:06,581 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 12:36:06,581 | INFO | 🆕 SPAWNED Agent 7a0b788e (Gen 0)
+2026-02-23 12:36:06,581 | INFO |    Budget: $100.00
+2026-02-23 12:36:06,581 | INFO |    Strategy: volatility_straddle
+2026-02-23 12:36:06,581 | INFO | ✅ All systems initialized
+2026-02-23 12:36:06,581 | INFO | 
+==================================================
+2026-02-23 12:36:06,581 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T12:36:06.581981
+2026-02-23 12:36:06,582 | INFO | ==================================================
+
+2026-02-23 12:36:06,582 | INFO | 🔄 Starting trading cycle...
+2026-02-23 12:36:36,595 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 12:36:36,596 | ERROR | Failed to get price, skipping cycle
+2026-02-23 12:36:36,596 | INFO | 💰 Running economics cycle...
+2026-02-23 12:36:36,602 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 12:36:36,604 | INFO |    Starting Balance: $100.00
+2026-02-23 12:36:36,604 | INFO |    Trading Profits:  $+0.00
+2026-02-23 12:36:36,604 | INFO |    Costs:            $4.00
+2026-02-23 12:36:36,605 | INFO |      - API Calls:    $1.00
+2026-02-23 12:36:36,607 | INFO |      - Compute:      $2.00
+2026-02-23 12:36:36,608 | INFO |      - Storage:      $0.50
+2026-02-23 12:36:36,608 | INFO |      - Network:      $0.50
+2026-02-23 12:36:36,608 | INFO |    Ending Balance:   $96.00
+2026-02-23 12:36:36,608 | INFO |    Sustainability:   0.00x
+2026-02-23 12:36:36,608 | INFO |    Replication Fund: $0.00
+2026-02-23 12:36:36,608 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 12:36:36,610 | INFO | 💰 Agent 7a0b788e P&L: $+0.00 | Balance: $100.00
+2026-02-23 12:36:36,611 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (19 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $76.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-76.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 12:36:36,611 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 12:36:36,611 | INFO | 
+==================================================
+2026-02-23 12:36:36,612 | INFO | ✅ Cycle complete
+2026-02-23 12:36:36,612 | INFO | ==================================================
+
+2026-02-23 13:36:11,278 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 13:36:11,278 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 13:36:11,278 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 13:36:11,279 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 13:36:11,279 | INFO | 
+2026-02-23 13:36:11,279 | INFO |    Agent ID: genesis
+2026-02-23 13:36:11,279 | INFO |    Initial Budget: $100.00
+2026-02-23 13:36:11,279 | INFO |    Paper Trading: True
+2026-02-23 13:36:11,279 | INFO | 
+2026-02-23 13:36:11,279 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 13:36:11,279 | INFO |    Daily Budget: $100.0
+2026-02-23 13:36:11,279 | INFO |    Max Trade: $20.0
+2026-02-23 13:36:11,279 | INFO |    Paper Trading: True
+2026-02-23 13:36:11,280 | INFO | 📂 Loaded 26 agents from registry
+2026-02-23 13:36:11,280 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 13:36:11,280 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 13:36:11,280 | INFO |    Daily burn rate: $8.00
+2026-02-23 13:36:11,280 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 13:36:11,281 | INFO | 🆕 SPAWNED Agent efcb6997 (Gen 0)
+2026-02-23 13:36:11,281 | INFO |    Budget: $100.00
+2026-02-23 13:36:11,281 | INFO |    Strategy: volatility_straddle
+2026-02-23 13:36:11,281 | INFO | ✅ All systems initialized
+2026-02-23 13:36:11,281 | INFO | 
+==================================================
+2026-02-23 13:36:11,281 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T13:36:11.281141
+2026-02-23 13:36:11,281 | INFO | ==================================================
+
+2026-02-23 13:36:11,281 | INFO | 🔄 Starting trading cycle...
+2026-02-23 13:36:41,307 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 13:36:41,310 | ERROR | Failed to get price, skipping cycle
+2026-02-23 13:36:41,310 | INFO | 💰 Running economics cycle...
+2026-02-23 13:36:41,314 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 13:36:41,315 | INFO |    Starting Balance: $100.00
+2026-02-23 13:36:41,315 | INFO |    Trading Profits:  $+0.00
+2026-02-23 13:36:41,315 | INFO |    Costs:            $4.00
+2026-02-23 13:36:41,315 | INFO |      - API Calls:    $1.00
+2026-02-23 13:36:41,315 | INFO |      - Compute:      $2.00
+2026-02-23 13:36:41,315 | INFO |      - Storage:      $0.50
+2026-02-23 13:36:41,315 | INFO |      - Network:      $0.50
+2026-02-23 13:36:41,315 | INFO |    Ending Balance:   $96.00
+2026-02-23 13:36:41,315 | INFO |    Sustainability:   0.00x
+2026-02-23 13:36:41,315 | INFO |    Replication Fund: $0.00
+2026-02-23 13:36:41,315 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 13:36:41,318 | INFO | 💰 Agent efcb6997 P&L: $+0.00 | Balance: $100.00
+2026-02-23 13:36:41,319 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (20 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $80.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-80.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 13:36:41,319 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 13:36:41,319 | INFO | 
+==================================================
+2026-02-23 13:36:41,319 | INFO | ✅ Cycle complete
+2026-02-23 13:36:41,320 | INFO | ==================================================
+
+2026-02-23 14:36:06,854 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 14:36:06,854 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 14:36:06,855 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 14:36:06,855 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 14:36:06,855 | INFO | 
+2026-02-23 14:36:06,855 | INFO |    Agent ID: genesis
+2026-02-23 14:36:06,855 | INFO |    Initial Budget: $100.00
+2026-02-23 14:36:06,855 | INFO |    Paper Trading: True
+2026-02-23 14:36:06,855 | INFO | 
+2026-02-23 14:36:06,855 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 14:36:06,855 | INFO |    Daily Budget: $100.0
+2026-02-23 14:36:06,855 | INFO |    Max Trade: $20.0
+2026-02-23 14:36:06,855 | INFO |    Paper Trading: True
+2026-02-23 14:36:06,855 | INFO | 📂 Loaded 27 agents from registry
+2026-02-23 14:36:06,856 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 14:36:06,856 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 14:36:06,856 | INFO |    Daily burn rate: $8.00
+2026-02-23 14:36:06,856 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 14:36:06,857 | INFO | 🆕 SPAWNED Agent 15830513 (Gen 0)
+2026-02-23 14:36:06,857 | INFO |    Budget: $100.00
+2026-02-23 14:36:06,857 | INFO |    Strategy: volatility_straddle
+2026-02-23 14:36:06,857 | INFO | ✅ All systems initialized
+2026-02-23 14:36:06,857 | INFO | 
+==================================================
+2026-02-23 14:36:06,857 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T14:36:06.857644
+2026-02-23 14:36:06,857 | INFO | ==================================================
+
+2026-02-23 14:36:06,857 | INFO | 🔄 Starting trading cycle...
+2026-02-23 14:36:36,875 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 14:36:36,878 | ERROR | Failed to get price, skipping cycle
+2026-02-23 14:36:36,878 | INFO | 💰 Running economics cycle...
+2026-02-23 14:36:36,882 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 14:36:36,882 | INFO |    Starting Balance: $100.00
+2026-02-23 14:36:36,882 | INFO |    Trading Profits:  $+0.00
+2026-02-23 14:36:36,882 | INFO |    Costs:            $4.00
+2026-02-23 14:36:36,882 | INFO |      - API Calls:    $1.00
+2026-02-23 14:36:36,882 | INFO |      - Compute:      $2.00
+2026-02-23 14:36:36,882 | INFO |      - Storage:      $0.50
+2026-02-23 14:36:36,882 | INFO |      - Network:      $0.50
+2026-02-23 14:36:36,883 | INFO |    Ending Balance:   $96.00
+2026-02-23 14:36:36,883 | INFO |    Sustainability:   0.00x
+2026-02-23 14:36:36,883 | INFO |    Replication Fund: $0.00
+2026-02-23 14:36:36,883 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 14:36:36,885 | INFO | 💰 Agent 15830513 P&L: $+0.00 | Balance: $100.00
+2026-02-23 14:36:36,885 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (21 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $84.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-84.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 14:36:36,885 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 14:36:36,885 | INFO | 
+==================================================
+2026-02-23 14:36:36,885 | INFO | ✅ Cycle complete
+2026-02-23 14:36:36,885 | INFO | ==================================================
+
+2026-02-23 16:36:22,763 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 16:36:22,763 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 16:36:22,763 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 16:36:22,763 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 16:36:22,763 | INFO | 
+2026-02-23 16:36:22,763 | INFO |    Agent ID: genesis
+2026-02-23 16:36:22,764 | INFO |    Initial Budget: $100.00
+2026-02-23 16:36:22,764 | INFO |    Paper Trading: True
+2026-02-23 16:36:22,764 | INFO | 
+2026-02-23 16:36:22,764 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 16:36:22,764 | INFO |    Daily Budget: $100.0
+2026-02-23 16:36:22,764 | INFO |    Max Trade: $20.0
+2026-02-23 16:36:22,764 | INFO |    Paper Trading: True
+2026-02-23 16:36:22,764 | INFO | 📂 Loaded 28 agents from registry
+2026-02-23 16:36:22,764 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 16:36:22,764 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 16:36:22,764 | INFO |    Daily burn rate: $8.00
+2026-02-23 16:36:22,765 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 16:36:22,766 | INFO | 🆕 SPAWNED Agent 211a5040 (Gen 0)
+2026-02-23 16:36:22,766 | INFO |    Budget: $100.00
+2026-02-23 16:36:22,766 | INFO |    Strategy: volatility_straddle
+2026-02-23 16:36:22,766 | INFO | ✅ All systems initialized
+2026-02-23 16:36:22,766 | INFO | 
+==================================================
+2026-02-23 16:36:22,766 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T16:36:22.766669
+2026-02-23 16:36:22,766 | INFO | ==================================================
+
+2026-02-23 16:36:22,766 | INFO | 🔄 Starting trading cycle...
+2026-02-23 16:36:52,786 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 16:36:52,787 | ERROR | Failed to get price, skipping cycle
+2026-02-23 16:36:52,788 | INFO | 💰 Running economics cycle...
+2026-02-23 16:36:52,792 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 16:36:52,792 | INFO |    Starting Balance: $100.00
+2026-02-23 16:36:52,792 | INFO |    Trading Profits:  $+0.00
+2026-02-23 16:36:52,792 | INFO |    Costs:            $4.00
+2026-02-23 16:36:52,792 | INFO |      - API Calls:    $1.00
+2026-02-23 16:36:52,792 | INFO |      - Compute:      $2.00
+2026-02-23 16:36:52,792 | INFO |      - Storage:      $0.50
+2026-02-23 16:36:52,792 | INFO |      - Network:      $0.50
+2026-02-23 16:36:52,792 | INFO |    Ending Balance:   $96.00
+2026-02-23 16:36:52,793 | INFO |    Sustainability:   0.00x
+2026-02-23 16:36:52,793 | INFO |    Replication Fund: $0.00
+2026-02-23 16:36:52,793 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 16:36:52,795 | INFO | 💰 Agent 211a5040 P&L: $+0.00 | Balance: $100.00
+2026-02-23 16:36:52,795 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (22 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $88.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-88.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 16:36:52,795 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 16:36:52,796 | INFO | 
+==================================================
+2026-02-23 16:36:52,796 | INFO | ✅ Cycle complete
+2026-02-23 16:36:52,796 | INFO | ==================================================
+
+2026-02-23 16:37:25,062 | INFO | ╔════════════════════════════════════════════════╗
+2026-02-23 16:37:25,062 | INFO | ║     🤖 WEB4 AUTONOMOUS ORCHESTRATOR            ║
+2026-02-23 16:37:25,062 | INFO | ║  Self-Replicating, Self-Sustaining AI Agent    ║
+2026-02-23 16:37:25,062 | INFO | ╚════════════════════════════════════════════════╝
+2026-02-23 16:37:25,062 | INFO | 
+2026-02-23 16:37:25,062 | INFO |    Agent ID: genesis
+2026-02-23 16:37:25,062 | INFO |    Initial Budget: $100.00
+2026-02-23 16:37:25,062 | INFO |    Paper Trading: True
+2026-02-23 16:37:25,062 | INFO | 
+2026-02-23 16:37:25,062 | INFO | 🤖 Web4 Bot initialized
+2026-02-23 16:37:25,063 | INFO |    Daily Budget: $100.0
+2026-02-23 16:37:25,063 | INFO |    Max Trade: $20.0
+2026-02-23 16:37:25,063 | INFO |    Paper Trading: True
+2026-02-23 16:37:25,063 | INFO | 📂 Loaded 29 agents from registry
+2026-02-23 16:37:25,063 | INFO | 🧬 Web4 Replication System initialized
+2026-02-23 16:37:25,063 | INFO | 💰 Economics system initialized for Agent genesis
+2026-02-23 16:37:25,063 | INFO |    Daily burn rate: $8.00
+2026-02-23 16:37:25,063 | INFO | 📂 Loaded state: {'trades': 0, 'wins': 0, 'losses': 0, 'profit_loss': 0.0, 'budget_remaining': 100.0}
+2026-02-23 16:37:25,063 | INFO | 🆕 SPAWNED Agent 418b1d84 (Gen 0)
+2026-02-23 16:37:25,063 | INFO |    Budget: $100.00
+2026-02-23 16:37:25,063 | INFO |    Strategy: volatility_straddle
+2026-02-23 16:37:25,063 | INFO | ✅ All systems initialized
+2026-02-23 16:37:25,063 | INFO | 
+==================================================
+2026-02-23 16:37:25,064 | INFO | 🤖 WEB4 CYCLE - 2026-02-23T16:37:25.064013
+2026-02-23 16:37:25,064 | INFO | ==================================================
+
+2026-02-23 16:37:25,064 | INFO | 🔄 Starting trading cycle...
+2026-02-23 16:37:55,075 | ERROR | Failed to get price: Command '['bankr', 'prompt', 'What is the current price of BTC?']' timed out after 30 seconds
+2026-02-23 16:37:55,077 | ERROR | Failed to get price, skipping cycle
+2026-02-23 16:37:55,077 | INFO | 💰 Running economics cycle...
+2026-02-23 16:37:55,082 | INFO | 📊 DAILY ECONOMICS REPORT - Agent genesis
+2026-02-23 16:37:55,082 | INFO |    Starting Balance: $100.00
+2026-02-23 16:37:55,082 | INFO |    Trading Profits:  $+0.00
+2026-02-23 16:37:55,082 | INFO |    Costs:            $4.00
+2026-02-23 16:37:55,082 | INFO |      - API Calls:    $1.00
+2026-02-23 16:37:55,082 | INFO |      - Compute:      $2.00
+2026-02-23 16:37:55,082 | INFO |      - Storage:      $0.50
+2026-02-23 16:37:55,082 | INFO |      - Network:      $0.50
+2026-02-23 16:37:55,083 | INFO |    Ending Balance:   $96.00
+2026-02-23 16:37:55,083 | INFO |    Sustainability:   0.00x
+2026-02-23 16:37:55,083 | INFO |    Replication Fund: $0.00
+2026-02-23 16:37:55,083 | INFO | 🚨 Burning capital fast - need action!
+2026-02-23 16:37:55,085 | INFO | 💰 Agent 418b1d84 P&L: $+0.00 | Balance: $100.00
+2026-02-23 16:37:55,085 | INFO | 
+
+╔══════════════════════════════════════════════════════════╗
+║          🤖 WEB4 FINANCIAL REPORT - Agent genesis          ║
+╠══════════════════════════════════════════════════════════╣
+  Period: 2026-02-17 to 2026-02-23 (23 days)
+  
+  💰 REVENUE
+     Total Trading Profits: $+0.00
+     Avg Daily Profit:      $0.00
+  
+  🔥 COSTS
+     Total Operating Costs: $92.00
+     Daily Burn Rate:       $8.00
+  
+  📊 METRICS
+     Net Profit:            $-92.00
+     Sustainability Ratio:  0.00x
+     Current Balance:       $96.00
+     Runway:                12.0 days
+     
+  🎯 STATUS
+     ⚠️  SUBSIDIZED
+     📈 GROWING
+  
+╚══════════════════════════════════════════════════════════╝
+        
+2026-02-23 16:37:55,085 | INFO | ⛽ Runway: 12.5 days
+2026-02-23 16:37:55,085 | INFO | 
+==================================================
+2026-02-23 16:37:55,085 | INFO | ✅ Cycle complete
+2026-02-23 16:37:55,085 | INFO | ==================================================
+

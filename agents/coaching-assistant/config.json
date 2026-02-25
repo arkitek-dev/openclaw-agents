@@ -1,0 +1,22 @@
+{
+  "email": {
+    "provider": "gmail",
+    "watch_keywords": ["practice", "match", "game", "tournament", "schedule", "cancelled", "rescheduled", "rain", "weather"],
+    "important_senders": [],
+    "alert_on": ["direct_mention", "reply_to_me", "keywords"]
+  },
+  "calendar": {
+    "provider": "apple",
+    "approval_required": true,
+    "auto_create": false
+  },
+  "weather": {
+    "check_before_events": ["practice", "match", "game"],
+    "alert_conditions": ["rain", "thunderstorm", "snow", "extreme_heat"],
+    "location": "auto_detect_from_event"
+  },
+  "notifications": {
+    "channel": "telegram",
+    "to": "7936258933"
+  }
+}

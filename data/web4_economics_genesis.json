@@ -1,0 +1,334 @@
+{
+  "agent_id": "genesis",
+  "history": [
+    {
+      "date": "2026-02-17",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-20",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-20",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-20",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-20",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-20",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-21",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-21",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-21",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-21",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-21",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-21",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    },
+    {
+      "date": "2026-02-23",
+      "starting_balance": 100.0,
+      "trading_profits": 0.0,
+      "costs": {
+        "api_calls": 1.0,
+        "compute": 2.0,
+        "storage": 0.5,
+        "network": 0.5
+      },
+      "ending_balance": 96.0,
+      "sustainability_ratio": 0.0,
+      "replication_fund": 0
+    }
+  ],
+  "cost_rates": {
+    "api_calls": 5.0,
+    "compute": 2.0,
+    "storage": 0.5,
+    "network": 0.5
+  },
+  "last_updated": "2026-02-23T16:37:55.080673"
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "video-engine"
+version = "0.1.0"
+description = "AI-powered automated video creation pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+    "replicate>=0.34.0",
+    "httpx>=0.27.0",
+    "ffmpeg-python>=0.2.0",
+    "textual>=0.89.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.7.0",
+    "elevenlabs>=1.0.0",
+    "openai>=1.50.0",
+    "rich>=13.9.0",
+]
+
+[project.scripts]
+video-engine = "main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["config", "engine", "templates", "tui"]

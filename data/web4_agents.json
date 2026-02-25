@@ -1,0 +1,305 @@
+{
+  "agents": [
+    {
+      "id": "f10d285a",
+      "created_at": "2026-02-17T20:35:56.050055",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "1902db04",
+      "created_at": "2026-02-20T07:16:57.795689",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "74ee60a3",
+      "created_at": "2026-02-20T11:55:21.463141",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "fa3d793a",
+      "created_at": "2026-02-20T12:36:10.958760",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "8964225e",
+      "created_at": "2026-02-20T13:36:08.829018",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "9be7af49",
+      "created_at": "2026-02-20T14:36:06.675715",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "c74e35f8",
+      "created_at": "2026-02-20T15:36:09.963888",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "bda01ce0",
+      "created_at": "2026-02-20T21:03:49.538303",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "fb559393",
+      "created_at": "2026-02-20T21:47:25.346942",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "aaeb40a8",
+      "created_at": "2026-02-21T04:04:46.282507",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "97a72a30",
+      "created_at": "2026-02-21T07:04:29.188345",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "c01deb15",
+      "created_at": "2026-02-21T07:23:16.774990",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "19fb5a9d",
+      "created_at": "2026-02-21T10:15:46.845253",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "ff62b2d2",
+      "created_at": "2026-02-21T10:16:27.908422",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "41d4d5bd",
+      "created_at": "2026-02-21T10:36:12.860262",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "2667a4fa",
+      "created_at": "2026-02-21T13:18:30.771563",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "7867393d",
+      "created_at": "2026-02-21T13:18:38.449430",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "9761ee54",
+      "created_at": "2026-02-21T16:39:38.066465",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "9365a308",
+      "created_at": "2026-02-21T20:43:36.982371",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "6421572a",
+      "created_at": "2026-02-23T04:27:17.563220",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "302d6aff",
+      "created_at": "2026-02-23T08:38:42.766190",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "add3ff3b",
+      "created_at": "2026-02-23T10:03:10.960760",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "35b432ec",
+      "created_at": "2026-02-23T10:04:11.839771",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "b7123683",
+      "created_at": "2026-02-23T10:36:20.207062",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "90a4cdda",
+      "created_at": "2026-02-23T11:36:10.597699",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "7a0b788e",
+      "created_at": "2026-02-23T12:36:06.581222",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "efcb6997",
+      "created_at": "2026-02-23T13:36:11.280556",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "15830513",
+      "created_at": "2026-02-23T14:36:06.856461",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "211a5040",
+      "created_at": "2026-02-23T16:36:22.765392",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    },
+    {
+      "id": "418b1d84",
+      "created_at": "2026-02-23T16:37:25.063406",
+      "parent_id": null,
+      "budget": 100.0,
+      "daily_profit": 0.0,
+      "generation": 0,
+      "status": "active",
+      "strategy": "volatility_straddle"
+    }
+  ],
+  "last_updated": "2026-02-23T16:37:55.083484"
+}
